@@ -1,0 +1,27 @@
+Package: parametrikolmayan
+Type: Package
+Title: Parametrik Olmayan İstatistikler: Sıra Testleri, Kesin Dağılımlar ve Sıra İlişkisi
+Version: 0.1.0
+Authors@R: person("Furkan", "Akduman", role = c("aut", "cre"),
+    email = "250136320+FlyerFukas@users.noreply.github.com")
+Description: Parametrik olmayan yöntemlerin test
+    edilmiş uygulaması: tek örneklem (işaret, Wilcoxon, binom, yüzdelik, dizi,
+    ki-kare uyum, Kolmogorov-Smirnov, Cramér-von Mises, Cox-Stuart, Noether),
+    iki bağımsız örneklem (ortanca, Mann-Whitney, Tukey, Ansari-Bradley, Mood,
+    Siegel-Tukey, kare sıralar, Moses, Wald-Wolfowitz, Hollander, Fisher, iki
+    örneklem K-S ve Cramér-von Mises), eşli örneklem (işaret, Wilcoxon, McNemar),
+    k bağımsız örneklem (ortanca, Kruskal-Wallis, kayma, Jonckheere-Terpstra,
+    Dunn, kontrast, Bell-Doksum, kare sıralar, k örneklem K-S), bloklu tasarım
+    (Friedman, ayarlanmış sıralar, Rhyne-Steel, Page, Durbin, Cochran Q) ve sıra
+    ilişkisi (Spearman, Kendall, Olmstead-Tukey, Hotelling-Pabst, Daniel, Kendall
+    W, kısmi τ, nokta çift serili, Mann-Kendall). Küçük örneklemde p değerleri
+    kesin dağılımlardan (bağlı sıralar dahil) hesaplanır. Her hesap Türkçe
+    yorumlu, varsayım denetimli bir "sonuc" nesnesi döndürür; Python projeleri
+    için JSON köprüsü (inst/cli.R) vardır.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.3)
+Imports: stats, utils, jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
