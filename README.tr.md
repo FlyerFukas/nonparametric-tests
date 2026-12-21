@@ -1,4 +1,4 @@
-# parametrik-olmayan
+# Parametrik Olmayan Testler
 
 <p align="center">
   <img src=".github/kapak.gif" alt="116 günün ozon ölçümü, çok çarpık: ortalama 42,1, ortanca 31,5" width="100%">
@@ -37,7 +37,7 @@ Bu cümleyi rapora olduğu gibi yazabilirsin, kimse p değerinin ne olduğunu so
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/parametrik-olmayan")
+remotes::install_github("FlyerFukas/nonparametric-tests")
 
 library(parametrikolmayan)
 h <- airquality[!is.na(airquality$Ozone), ]
@@ -63,7 +63,7 @@ Küçük örneklemde p değeri tam dağılımdan, kesin olarak hesaplanır. Her 
 
 577 otomatik kontrol var. Sonuçlar R'nin `stats` fonksiyonlarıyla ve ayrıca hesaplanan kesin dağılımlarla karşılaştırılıyor, çözümlü örnekler ham veriden yeniden hesaplanıyor. [Seçim rehberi](dokuman/SECIM-REHBERI.md) sorudan başlayıp yönteme götürüyor.
 
-İlgili: evet/hayır cevapları ve yüzdeler için [kategorik-veri-analizi](https://github.com/FlyerFukas/kategorik-veri-analizi), grup ortalamaları için [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller).
+İlgili: evet/hayır cevapları ve yüzdeler için [categorical-data-analysis](https://github.com/FlyerFukas/categorical-data-analysis), grup ortalamaları için [linear-models](https://github.com/FlyerFukas/linear-models).
 
 ## Lisans
 

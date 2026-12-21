@@ -1,4 +1,4 @@
-# parametrik-olmayan
+# Nonparametric Tests
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Ozone readings on 116 days, heavily skewed: the mean is 42.1 while the median is 31.5" width="100%">
@@ -37,7 +37,7 @@ You can put that sentence in a report and nobody needs to ask what a p value is.
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/parametrik-olmayan")
+remotes::install_github("FlyerFukas/nonparametric-tests")
 
 library(parametrikolmayan)
 h <- airquality[!is.na(airquality$Ozone), ]
@@ -65,7 +65,7 @@ Small samples get exact p values, computed from the full distribution. Every res
 
 577 automated checks. Results are compared with R's `stats` functions and with independently computed exact distributions, and the worked examples are recalculated from their raw data. A [guide to choosing a method](dokuman/SECIM-REHBERI.md) (in Turkish) starts from the question you have.
 
-Related: [kategorik-veri-analizi](https://github.com/FlyerFukas/kategorik-veri-analizi) for yes/no answers and percentages, [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller) for comparing group means.
+Related: [categorical-data-analysis](https://github.com/FlyerFukas/categorical-data-analysis) for yes/no answers and percentages, [linear-models](https://github.com/FlyerFukas/linear-models) for comparing group means.
 
 ## Licence
 
